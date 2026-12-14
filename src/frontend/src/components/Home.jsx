@@ -456,7 +456,27 @@ const DISTANCES = [{
   place: "Varanasi Jn. Railway Station",
   time: "26 min",
   type: "ride"
-}];
+},{
+  place: "Evening Ganga Aarti",
+  time: "Via Dashashwamedh Ghat",
+  type: "ride"
+},
+{
+  place: "Other ghats along the river",
+  time: "Short walk or boat ride",
+  type: "ride"
+},
+{
+  place: "Godowlia market and street food",
+  time: "Walkable",
+  type: "ride"
+},
+{
+  place: "Varanasi Airport (VNS)",
+  time: "About 25 km, around 50 minutes by car",
+  type: "ride"
+},
+                  ];
 
 /*  House rules */
 const HOUSE_RULES = ["Switch off AC, lights and fan before leaving your room", "Quiet hours: 22:00 - 06:00", "Only vegetarian food & drinks allowed", "Smoking allowed outdoors only", "No eating in bedrooms - please use the dining area", "Damages are chargeable"];
