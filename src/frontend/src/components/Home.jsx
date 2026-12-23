@@ -527,6 +527,7 @@ export default function Home() {
   const [lightboxRoomIdx, setLightboxRoomIdx] = useState(0);
   const [lightboxImageIdx, setLightboxImageIdx] = useState(0);
   const [loading, setLoading] = useState(true);
+  const [openFaqIdx, setOpenFaqIdx] = useState(0);
   useEffect(() => {
     if (loading) return;
     const lenis = new Lenis();
