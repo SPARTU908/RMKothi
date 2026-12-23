@@ -19,6 +19,7 @@ import HotelNearGangaAarti from "./components/HotelNearGangaAarti";
 import HotelNearGangaGhat from "./components/HotelNearGangaGhat";
 import HotelNearGodowlia from "./components/HotelNearGodowlia";
 import TempleRitualsAndPuja from "./components/TempleRitualsAndPuja";
+import LocationHowToReach from "./components/LocationHowToReach";
 
 // Inject Vercel Analytics
 inject();
@@ -98,7 +99,12 @@ const templeRitualsRoute = createRoute({
   path: '/temple-rituals-and-puja',
   component: TempleRitualsAndPuja
 });
-const routeTree = rootRoute.addChildren([indexRoute, blogRoute, blogdetailsRoute, reviewsRoute,heritageHotelRoute,kashiFamilySuiteRoute,superiorRoomTerraceRoute,standardRoomRoute,hotelNearTempleRoute,hotelNearDashashwamedhRoute,hotelNearGangaAartiRoute,hotelNearGangaGhatRoute,hotelNearGodowliaRoute,templeRitualsRoute]);
+const locationHowToReachRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/location-how-to-reach',
+  component: LocationHowToReach
+});
+const routeTree = rootRoute.addChildren([indexRoute, blogRoute, blogdetailsRoute, reviewsRoute,heritageHotelRoute,kashiFamilySuiteRoute,superiorRoomTerraceRoute,standardRoomRoute,hotelNearTempleRoute,hotelNearDashashwamedhRoute,hotelNearGangaAartiRoute,hotelNearGangaGhatRoute,hotelNearGodowliaRoute,templeRitualsRoute,locationHowToReachRoute]);
 const router = createRouter({
   routeTree
 });
