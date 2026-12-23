@@ -819,7 +819,9 @@ export default function Home() {
                 <motion.h1 variants={fadeUp} className="font-display text-4xl sm:text-5xl md:text-6xl font-semibold text-white leading-[1.1] tracking-tight mb-4">
                 Best Hotel in Varanasi:
                   <br />
-                  <span className="italic text-amber-200">A 300-Year-Old Heritage Haveli Near Kashi Vishwanath</span>
+                 <span className="italic text-amber-200 text-base sm:text-xl block mt-2">
+  A 300-Year-Old Heritage Haveli Near Kashi Vishwanath
+</span>
                 </motion.h1>
 
                 <motion.p variants={fadeUp} className="text-white/80 text-lg sm:text-xl font-light mb-8 leading-relaxed">
