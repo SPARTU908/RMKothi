@@ -15,6 +15,7 @@ import SuperiorRoomTerrace from "./components/SuperiorRoomTerrace";
 import StandardRoom from "./components/StandardRoom";
 import HotelNearKashiVishwanath from "./components/HotelNearKashiVishwanath";
 import HotelNearDashashwamedhGhat from "./components/HotelNearDashashwamedhGhat";
+import HotelNearGangaAarti from "./components/HotelNearGangaAarti";
 
 // Inject Vercel Analytics
 inject();
@@ -74,7 +75,12 @@ const hotelNearDashashwamedhRoute = createRoute({
   path: '/hotel-near-dashashwamedh-ghat',
   component: HotelNearDashashwamedhGhat
 });
-const routeTree = rootRoute.addChildren([indexRoute, blogRoute, blogdetailsRoute, reviewsRoute,heritageHotelRoute,kashiFamilySuiteRoute,superiorRoomTerraceRoute,standardRoomRoute,hotelNearTempleRoute,hotelNearDashashwamedhRoute]);
+const hotelNearGangaAartiRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/hotel-near-ganga-aarti-varanasi',
+  component: HotelNearGangaAarti
+});
+const routeTree = rootRoute.addChildren([indexRoute, blogRoute, blogdetailsRoute, reviewsRoute,heritageHotelRoute,kashiFamilySuiteRoute,superiorRoomTerraceRoute,standardRoomRoute,hotelNearTempleRoute,hotelNearDashashwamedhRoute,hotelNearGangaAartiRoute]);
 const router = createRouter({
   routeTree
 });
