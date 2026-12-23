@@ -8,6 +8,8 @@ import Home from "./components/Home";
 import Blog from "./components/Blog";
 import BlogDetails from "./components/BlogDetails";
 import Reviews from "./components/Reviews";
+
+import HeritageHotelVaranasi from "./components/HeritageHotelVaranasi";
 // Inject Vercel Analytics
 inject();
 BigInt.prototype.toJSON = function () {
@@ -36,7 +38,12 @@ const reviewsRoute = createRoute({
   path: '/reviews',
   component: Reviews
 });
-const routeTree = rootRoute.addChildren([indexRoute, blogRoute, blogdetailsRoute, reviewsRoute]);
+const heritageHotelRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/heritage-hotel-in-varanasi',
+  component: HeritageHotelVaranasi
+});
+const routeTree = rootRoute.addChildren([indexRoute, blogRoute, blogdetailsRoute, reviewsRoute,heritageHotelRoute]);
 const router = createRouter({
   routeTree
 });
