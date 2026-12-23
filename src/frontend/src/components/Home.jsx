@@ -852,6 +852,49 @@ export default function Home() {
             </div>
           </section>
 
+            {/* Direct Booking Banner */}
+<section className="py-12 sm:py-16 px-4 sm:px-6 bg-secondary/30 border-b border-border relative z-10">
+  <div className="max-w-5xl mx-auto">
+    <motion.div
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, margin: "-60px" }}
+      variants={fadeUp}
+      className="bg-card rounded-2xl border border-border p-6 sm:p-10 shadow-xs flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6"
+    >
+      <div className="space-y-3 max-w-2xl">
+        <p className="text-xs font-medium tracking-widest uppercase text-primary">
+          Direct Booking Privilege
+        </p>
+        <h2 className="font-display text-2xl sm:text-3xl font-semibold text-foreground leading-tight">
+          Book Direct and Stay Better
+        </h2>
+        <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
+          When you book on our own website, you deal with the team that looks after the haveli every day. Ask us about early check-in and late check-out (subject to availability), and about help with darshan, puja and Ganga Aarti planning.{" "}
+          <span className="text-foreground font-medium">
+            Enjoy a complimentary light vegetarian breakfast when you book directly with us.
+          </span>
+        </p>
+      </div>
+
+      <div className="flex-shrink-0 w-full lg:w-auto">
+        <Button
+          onClick={() =>
+            window.open(
+              "https://live.ipms247.com/booking/book-rooms-rudreshwarmahadeokothibyvns",
+              "_blank"
+            )
+          }
+          size="lg"
+          className="w-full lg:w-auto bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 py-6 text-base shadow-sm"
+        >
+          Book Direct Now
+        </Button>
+      </div>
+    </motion.div>
+  </div>
+</section>
+
           {/* About */}
           <section id="about" className="py-20 sm:py-28 px-4 sm:px-6 bg-background relative z-10">
             <div className="max-w-5xl mx-auto">
@@ -983,6 +1026,100 @@ export default function Home() {
           </section>
 
           <div className="section-divider" />
+
+                {/* Comparison: Best Hotels in Varanasi */}
+<section id="comparison" className="py-20 sm:py-28 px-4 sm:px-6 bg-background relative z-10">
+  <div className="max-w-5xl mx-auto">
+    <motion.div
+      variants={stagger}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, margin: "-80px" }}
+      className="space-y-10"
+    >
+      <motion.div variants={fadeUp} className="max-w-3xl">
+        <p className="text-sm font-medium tracking-widest uppercase text-primary mb-3">
+          Why Stay With Us
+        </p>
+        <h2 className="font-display text-3xl sm:text-5xl font-semibold text-foreground leading-tight mb-6">
+          How We Compare With the Best Hotels in Varanasi
+        </h2>
+        <p className="text-muted-foreground text-base leading-relaxed">
+          Varanasi has many good stays, from large riverside hotels to simple guest houses. Among the best hotels in Varanasi, we aim to be different in three ways: scale (four rooms), setting (an old haveli in the heart of Kashi) and service (a small team that knows the lanes, the priests and the timings).
+        </p>
+      </motion.div>
+
+      {/* 3 Differentiator Cards */}
+      <motion.div variants={stagger} className="grid sm:grid-cols-3 gap-4 sm:gap-6">
+        {[
+          {
+            title: "Scale",
+            subtitle: "Four Intimate Rooms",
+            desc: "Quiet, uncrowded heritage living rather than a busy commercial lobby."
+          },
+          {
+            title: "Setting",
+            subtitle: "300-Year-Old Haveli",
+            desc: "An ancestral home in the spiritual heart of Kashi, steps from the temple."
+          },
+          {
+            title: "Service",
+            subtitle: "Local Care & Guidance",
+            desc: "A small team that knows the lanes, the priests, and the darshan timings."
+          }
+        ].map((item) => (
+          <motion.div
+            key={item.title}
+            variants={fadeUp}
+            className="bg-card rounded-2xl border border-border p-6 shadow-xs"
+          >
+            <p className="text-xs font-semibold tracking-widest uppercase text-primary mb-1">
+              {item.title}
+            </p>
+            <h3 className="font-display text-xl font-semibold text-foreground mb-2">
+              {item.subtitle}
+            </h3>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              {item.desc}
+            </p>
+          </motion.div>
+        ))}
+      </motion.div>
+
+      {/* Honest Fit & Internal Links */}
+      <motion.div
+        variants={fadeUp}
+        className="bg-secondary/30 rounded-2xl border border-border p-6 sm:p-8"
+      >
+        <p className="text-muted-foreground text-base leading-relaxed">
+          If you want a large hotel with an on-site restaurant and parking, we may not be the right fit, and we will tell you so honestly. If you want a calm, authentic and walkable stay close to the temple, we probably are.{" "}
+          <a
+            href="/blog"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick("/blog");
+            }}
+            className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+          >
+            Compare our heritage hotel in Varanasi with other options
+          </a>
+          , or{" "}
+          <a
+            href="#distances"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick("#distances");
+            }}
+            className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+          >
+            see our location near the Ganga ghats
+          </a>
+          .
+        </p>
+      </motion.div>
+    </motion.div>
+  </div>
+</section>
 
           {/* Amenities */}
           <section id="amenities" className="py-20 sm:py-28 px-4 sm:px-6 bg-secondary/30 relative z-10">
