@@ -909,31 +909,31 @@ export default function Home() {
                     About Us
                   </motion.p>
                   <motion.h2 variants={fadeUp} className="font-display text-4xl sm:text-5xl font-semibold text-foreground leading-tight mb-5">
-                    A 300-Year-Old
+                     Welcome to Our Hotel in Varanasi
+
                     <br />
                     <span className="italic font-light">Heritage Haveli</span>
                   </motion.h2>
                   <motion.div variants={fadeUp} className="space-y-4 text-muted-foreground leading-relaxed">
                     <p>
-                      Step into a world of royal elegance, deep spirituality, and
-                      living history at Rudreshwar Mahadeo Kothi - a 300-year-old
-                      ancestral haveli steeped in tradition. Just a 3-minute walk
-                      from the Kashi Vishwanath Temple and 10 minutes from the
-                      sacred ghats of the Ganges.
+                    Rudreshwar Mahadeo Kothi is a 300-year-old heritage haveli that now welcomes guests as a boutique hotel 
+                      and homestay in the old lanes of Varanasi. If you are looking for a hotel in Varanasi that feels like Kashi itself, 
+                      this is the house for you. Old-world character sits side by side with air-conditioned rooms, free Wi-Fi and a front desk
+                      that is open day and night.
+
                     </p>
                     <p>
-                      This heritage home features soaring ceilings, ornate
-                      courtyards, intricate carvings, and an in-house Lord
-                      Vishwanath Temple - a rare private shrine within the
-                      property. The Yaksh Vinayaka Shrine, one of the 56 revered
-                      Vinayak temples of Varanasi, is also located here.
+                       We are only a few minutes' walk from Kashi Vishwanath Temple, and close to Dashashwamedh Ghat, 
+                      Godowlia and the evening Ganga Aarti. That makes us a practical base for pilgrims, families and first-time visitors. 
+                      Read more about our heritage hotel in Varanasi, or see exactly how close we are to the temple.
+
                     </p>
-                    <p>
+                    {/* <p>
                       Traditional ritual facilities - Rudrabhishek,
                       Mahamrityunjaya Path, and other pujas - can be arranged on
                       request. Modern amenities ensure a seamless stay without
                       losing the soul of this living heritage.
-                    </p>
+                    </p> */}
                   </motion.div>
                 </div>
 
@@ -1015,8 +1015,12 @@ export default function Home() {
                     Our Rooms
                   </p>
                   <h2 className="font-display text-4xl sm:text-5xl font-semibold text-foreground leading-tight">
-                    Crafted for Your Comfort
+                      Heritage Rooms in Varanasi
                   </h2>
+                  <p className="text-muted-foreground mt-3">
+                 We keep the house small on purpose. With only four rooms, every guest gets personal attention. Every room has free Wi-Fi and air conditioning, and some have a balcony or terrace. See all our heritage rooms in Varanasi.
+
+                  </p>
                 </motion.div>
 
                 <RoomsGrid onInquire={() => document.querySelector("#contact")?.scrollIntoView({
@@ -1211,10 +1215,11 @@ export default function Home() {
                     Location
                   </p>
                   <h2 className="font-display text-4xl sm:text-5xl font-semibold text-foreground leading-tight">
-                    Important Distances
+                   Perfectly Placed: Close to the Temple, the Ghats and the Aarti
                   </h2>
-                  <p className="text-muted-foreground mt-3">
-                    Everything in Varanasi, minutes away
+                   <p className="text-muted-foreground mt-3">
+                  Varanasi is best explored on foot, and our address in Bansphatak puts the main sights within easy walking distance. Use the table below to plan your first day. For turn-by-turn directions, see how to reach us.
+
                   </p>
                 </motion.div>
 
