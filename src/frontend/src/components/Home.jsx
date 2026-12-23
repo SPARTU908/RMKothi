@@ -1247,6 +1247,242 @@ export default function Home() {
 
           <div className="section-divider" />
 
+             {/* About Kashi Vishwanath Temple and the Corridor */}
+<section id="temple-corridor" className="py-20 sm:py-28 px-4 sm:px-6 bg-secondary/30 relative z-10">
+  <div className="max-w-5xl mx-auto">
+    <motion.div
+      variants={stagger}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, margin: "-80px" }}
+      className="bg-card rounded-3xl border border-border p-8 sm:p-12 shadow-xs"
+    >
+      <motion.div variants={fadeUp} className="max-w-3xl">
+        <div className="inline-flex items-center gap-2 text-primary text-xs font-semibold tracking-widest uppercase mb-3">
+          <Flame className="w-4 h-4" />
+          <span>Sacred Heritage</span>
+        </div>
+
+        <h2 className="font-display text-3xl sm:text-5xl font-semibold text-foreground leading-tight mb-6">
+          About Kashi Vishwanath Temple and the Corridor
+        </h2>
+
+        <div className="space-y-4 text-muted-foreground text-base leading-relaxed">
+          <p>
+            Kashi Vishwanath Temple is dedicated to Lord Shiva and is one of
+            the twelve Jyotirlingas, which makes it one of the holiest places in
+            Hinduism. The Kashi Vishwanath Corridor, inaugurated in December
+            2021, created a wide, direct path between the temple and the Ganga
+            ghats, so pilgrims can walk from the river to the sanctum with far
+            more ease than before.
+          </p>
+
+          <p>
+            Staying close lets you visit at quiet hours, early morning or late
+            evening, when the lanes are calmer. Before you go, read our{" "}
+            <a
+              href="/blog"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick("/blog");
+              }}
+              className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+            >
+              Kashi Vishwanath darshan guide
+            </a>{" "}
+            and our{" "}
+            <a
+              href="/blog"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick("/blog");
+              }}
+              className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+            >
+              Kashi Vishwanath Corridor guide
+            </a>
+            . If you plan to visit the temple during a festival, see{" "}
+            <a
+              href="/blog"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick("/blog");
+              }}
+              className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+            >
+              Mahashivratri in Varanasi
+            </a>{" "}
+            and{" "}
+            <a
+              href="/blog"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick("/blog");
+              }}
+              className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+            >
+              Dev Deepawali in Varanasi
+            </a>
+            .
+          </p>
+        </div>
+      </motion.div>
+    </motion.div>
+  </div>
+</section>
+
+           <div className="section-divider" />
+          {/* Travellers: Hotel in Banaras */}
+<section id="travellers" className="py-20 sm:py-28 px-4 sm:px-6 bg-secondary/30 relative z-10">
+  <div className="max-w-5xl mx-auto">
+    <motion.div
+      variants={stagger}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, margin: "-80px" }}
+      className="space-y-10"
+    >
+      <motion.div variants={fadeUp} className="max-w-3xl">
+        <p className="text-sm font-medium tracking-widest uppercase text-primary mb-3">
+          Who We Host
+        </p>
+        <h2 className="font-display text-3xl sm:text-5xl font-semibold text-foreground leading-tight mb-5">
+          A Hotel in Banaras for Every Kind of Traveller
+        </h2>
+        <p className="text-muted-foreground text-base leading-relaxed">
+          Many guests still call the city Banaras, and our house is a hotel in
+          Banaras in the truest sense: an old home, in an old lane, run with
+          old-fashioned care.
+        </p>
+      </motion.div>
+
+      <motion.ul variants={stagger} className="grid sm:grid-cols-2 gap-4 sm:gap-5">
+        <motion.li
+          variants={fadeUp}
+          className="bg-card rounded-2xl border border-border p-5 sm:p-6 shadow-xs flex items-start gap-3.5"
+        >
+          <span className="w-2.5 h-2.5 rounded-full bg-primary flex-shrink-0 mt-2" />
+          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
+            <strong className="text-foreground font-semibold">Families:</strong>{" "}
+            the{" "}
+            <a
+              href="#rooms"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick("#rooms");
+              }}
+              className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+            >
+              Kashi Family Suite
+            </a>{" "}
+            keeps everyone together.
+          </p>
+        </motion.li>
+
+        <motion.li
+          variants={fadeUp}
+          className="bg-card rounded-2xl border border-border p-5 sm:p-6 shadow-xs flex items-start gap-3.5"
+        >
+          <span className="w-2.5 h-2.5 rounded-full bg-primary flex-shrink-0 mt-2" />
+          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
+            <strong className="text-foreground font-semibold">Elderly parents:</strong>{" "}
+            read{" "}
+            <a
+              href="/blog"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick("/blog");
+              }}
+              className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+            >
+              Varanasi trip with elderly parents
+            </a>{" "}
+            before you plan. The haveli has no lift, so please tell us about
+            any mobility needs when you book.
+          </p>
+        </motion.li>
+
+        <motion.li
+          variants={fadeUp}
+          className="bg-card rounded-2xl border border-border p-5 sm:p-6 shadow-xs flex items-start gap-3.5"
+        >
+          <span className="w-2.5 h-2.5 rounded-full bg-primary flex-shrink-0 mt-2" />
+          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
+            <strong className="text-foreground font-semibold">Pilgrims:</strong>{" "}
+            stay close to the temple and arrange your puja and rituals.
+          </p>
+        </motion.li>
+
+        <motion.li
+          variants={fadeUp}
+          className="bg-card rounded-2xl border border-border p-5 sm:p-6 shadow-xs flex items-start gap-3.5"
+        >
+          <span className="w-2.5 h-2.5 rounded-full bg-primary flex-shrink-0 mt-2" />
+          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
+            <strong className="text-foreground font-semibold">Couples and solo travellers:</strong>{" "}
+            choose the{" "}
+            <a
+              href="#rooms"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick("#rooms");
+              }}
+              className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+            >
+              Standard Room
+            </a>{" "}
+            or the{" "}
+            <a
+              href="#rooms"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick("#rooms");
+              }}
+              className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+            >
+              Superior Room with Terrace
+            </a>
+            .
+          </p>
+        </motion.li>
+
+        <motion.li
+          variants={fadeUp}
+          className="bg-card rounded-2xl border border-border p-5 sm:p-6 shadow-xs flex items-start gap-3.5 sm:col-span-2"
+        >
+          <span className="w-2.5 h-2.5 rounded-full bg-primary flex-shrink-0 mt-2" />
+          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
+            <strong className="text-foreground font-semibold">Festival visitors:</strong>{" "}
+            book early for{" "}
+            <a
+              href="/blog"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick("/blog");
+              }}
+              className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+            >
+              Dev Deepawali
+            </a>{" "}
+            and{" "}
+            <a
+              href="/blog"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick("/blog");
+              }}
+              className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+            >
+              Mahashivratri
+            </a>
+            , when rooms fill quickly.
+          </p>
+        </motion.li>
+      </motion.ul>
+    </motion.div>
+  </div>
+</section>
+
           {/* Gallery */}
           <section id="gallery" className="py-24 sm:py-32 px-4 sm:px-6 relative z-10 overflow-hidden bg-background">
             {/* Background flair - Replaced CSS blur with lightweight radial gradient */}
@@ -1436,6 +1672,244 @@ export default function Home() {
           </section>
 
           <div className="section-divider" />
+
+             {/* FAQ Section */}
+<section id="faq" className="py-20 sm:py-28 px-4 sm:px-6 bg-background relative z-10">
+  <div className="max-w-4xl mx-auto">
+    <motion.div
+      variants={stagger}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, margin: "-80px" }}
+    >
+      <motion.div variants={fadeUp} className="text-center mb-12">
+        <p className="text-sm font-medium tracking-widest uppercase text-primary mb-3">
+          Have Questions?
+        </p>
+        <h2 className="font-display text-3xl sm:text-5xl font-semibold text-foreground leading-tight">
+          Frequently Asked Questions
+        </h2>
+      </motion.div>
+
+      <motion.div variants={stagger} className="space-y-3">
+        {[
+          {
+            question:
+              "Is Rudreshwar Mahadeo Kothi a good hotel in Varanasi for first-time visitors?",
+            answer: (
+              <>
+                Yes. We are a heritage haveli a few minutes&apos; walk from
+                Kashi Vishwanath Temple, and our team will help you plan
+                darshan, aarti and boat rides. Start with our{" "}
+                <a
+                  href="/blog"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick("/blog");
+                  }}
+                  className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+                >
+                  2-day Varanasi itinerary
+                </a>
+                .
+              </>
+            )
+          },
+          {
+            question:
+              "How far is the hotel from Kashi Vishwanath Temple and Dashashwamedh Ghat?",
+            answer: (
+              <>
+                The temple is a few minutes&apos; walk and Dashashwamedh Ghat is
+                about 8–10 minutes on foot. See{" "}
+                <a
+                  href="#directions"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick("#directions");
+                  }}
+                  className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+                >
+                  how to reach us
+                </a>
+                .
+              </>
+            )
+          },
+          {
+            question: "How do I reach the hotel from Varanasi Airport?",
+            answer: (
+              <>
+                The airport is about 50 minutes by car. Read our guide on{" "}
+                <a
+                  href="/blog"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick("/blog");
+                  }}
+                  className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+                >
+                  how to reach Kashi Vishwanath Temple from the airport
+                </a>
+                . Please{" "}
+                <a
+                  href="#contact"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick("#contact");
+                  }}
+                  className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+                >
+                  contact us
+                </a>{" "}
+                for the final walking route into the lane.
+              </>
+            )
+          },
+          {
+            question: "Can you arrange Rudrabhishek or Mahamrityunjaya Path?",
+            answer: (
+              <>
+                Yes, we can help you arrange it. See{" "}
+                <a
+                  href="#about"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick("#about");
+                  }}
+                  className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+                >
+                  temple rituals and puja
+                </a>{" "}
+                or{" "}
+                <a
+                  href="#contact"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick("#contact");
+                  }}
+                  className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+                >
+                  contact us
+                </a>{" "}
+                with your preferred date.
+              </>
+            )
+          },
+          {
+            question: "Is the haveli suitable for elderly guests?",
+            answer: (
+              <>
+                The haveli has no lift, so please tell us about any mobility
+                needs before booking and we will advise on the best room. See
+                also{" "}
+                <a
+                  href="/blog"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick("/blog");
+                  }}
+                  className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+                >
+                  Varanasi trip with elderly parents
+                </a>
+                .
+              </>
+            )
+          },
+          {
+            question: "Is breakfast included?",
+            answer:
+              "Breakfast is available daily (complimentary light vegetarian breakfast for direct bookers, or available for an extra charge)."
+          },
+          {
+            question: "What are the check-in and check-out times?",
+            answer:
+              "Check-in is from 12:00 noon and check-out is at 11:00 AM. Early check-in and late check-out are available on request, subject to availability and a fee."
+          },
+          {
+            question: "Is there parking, and are pets allowed?",
+            answer: (
+              <>
+                There is no on-site parking and pets are not allowed. Please{" "}
+                <a
+                  href="#contact"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick("#contact");
+                  }}
+                  className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+                >
+                  contact us
+                </a>{" "}
+                for drop-off and nearby parking advice.
+              </>
+            )
+          },
+          {
+            question: "How can I book at the best rate?",
+            answer: (
+              <>
+                Book on our website. See{" "}
+                <a
+                  href="https://live.ipms247.com/booking/book-rooms-rudreshwarmahadeokothibyvns"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary font-medium underline underline-offset-4 hover:text-primary/80 transition-colors"
+                >
+                  book direct
+                </a>{" "}
+                for current offers and availability.
+              </>
+            )
+          }
+        ].map((faq, idx) => {
+          const isOpen = openFaqIdx === idx;
+          return (
+            <motion.div
+              key={faq.question}
+              variants={fadeUp}
+              data-ocid={`faq.item.${idx + 1}`}
+              className="bg-card border border-border rounded-2xl overflow-hidden shadow-xs hover:shadow-md transition-shadow"
+            >
+              <button
+                type="button"
+                onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
+                aria-expanded={isOpen}
+                className="w-full flex items-center justify-between gap-4 px-6 py-4 text-left"
+              >
+                <span className="font-semibold text-foreground text-sm sm:text-base">
+                  {faq.question}
+                </span>
+                <ChevronDown
+                  className={`w-5 h-5 text-muted-foreground flex-shrink-0 transition-transform duration-300 ${
+                    isOpen ? "rotate-180 text-primary" : ""
+                  }`}
+                />
+              </button>
+
+              <AnimatePresence initial={false}>
+                {isOpen && (
+                  <motion.div
+                    initial={{ height: 0, opacity: 0 }}
+                    animate={{ height: "auto", opacity: 1 }}
+                    exit={{ height: 0, opacity: 0 }}
+                    transition={{ duration: 0.28, ease: "easeInOut" }}
+                    className="overflow-hidden"
+                  >
+                    <div className="px-6 pb-5 pt-1 text-sm sm:text-base text-muted-foreground leading-relaxed border-t border-border/50">
+                      {faq.answer}
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </motion.div>
+          );
+        })}
+      </motion.div>
+    </motion.div>
+  </div>
+</section>
 
           {/* Booking Form */}
           <section id="contact" className="py-20 sm:py-28 px-4 sm:px-6 relative z-10">
