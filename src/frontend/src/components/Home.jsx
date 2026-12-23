@@ -817,9 +817,9 @@ export default function Home() {
                 </motion.div>
 
                 <motion.h1 variants={fadeUp} className="font-display text-4xl sm:text-5xl md:text-6xl font-semibold text-white leading-[1.1] tracking-tight mb-4">
-                  Rudreshwar
+                Best Hotel in Varanasi:
                   <br />
-                  <span className="italic text-amber-200">Mahadeo Kothi</span>
+                  <span className="italic text-amber-200">A 300-Year-Old Heritage Haveli Near Kashi Vishwanath</span>
                 </motion.h1>
 
                 <motion.p variants={fadeUp} className="text-white/80 text-lg sm:text-xl font-light mb-8 leading-relaxed">
