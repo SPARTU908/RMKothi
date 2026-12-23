@@ -10,6 +10,8 @@ import BlogDetails from "./components/BlogDetails";
 import Reviews from "./components/Reviews";
 
 import HeritageHotelVaranasi from "./components/HeritageHotelVaranasi";
+import KashiFamilySuite from "./components/KashiFamilySuite";
+
 // Inject Vercel Analytics
 inject();
 BigInt.prototype.toJSON = function () {
@@ -43,7 +45,12 @@ const heritageHotelRoute = createRoute({
   path: '/heritage-hotel-in-varanasi',
   component: HeritageHotelVaranasi
 });
-const routeTree = rootRoute.addChildren([indexRoute, blogRoute, blogdetailsRoute, reviewsRoute,heritageHotelRoute]);
+const kashiFamilySuiteRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/rooms/kashi-family-suite',
+  component: KashiFamilySuite
+});
+const routeTree = rootRoute.addChildren([indexRoute, blogRoute, blogdetailsRoute, reviewsRoute,heritageHotelRoute,kashiFamilySuiteRoute]);
 const router = createRouter({
   routeTree
 });
